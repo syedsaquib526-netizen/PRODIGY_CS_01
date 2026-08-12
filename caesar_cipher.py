@@ -1,25 +1,4 @@
-"""
-PRODIGY_CS_01
-Caesar Cipher Encryption and Decryption Tool
-
-Cyber Security Internship - Prodigy Infotech
-
-Description:
-This program implements the Caesar Cipher algorithm.
-It allows users to:
-1. Encrypt a message
-2. Decrypt a message
-3. Perform brute-force analysis
-4. Learn about the security limitations of Caesar Cipher
-
-Note:
-Caesar Cipher is a classical educational cipher.
-It should NOT be used to protect real confidential information.
-"""
-
-# ---------------------------------------------------------
 # DISPLAY BANNER
-# ---------------------------------------------------------
 
 def display_banner():
     print("=" * 65)
@@ -29,9 +8,7 @@ def display_banner():
     print("=" * 65)
 
 
-# ---------------------------------------------------------
 # VALIDATE SHIFT VALUE
-# ---------------------------------------------------------
 
 def get_shift():
     """
@@ -51,9 +28,7 @@ def get_shift():
             print("Error: Please enter a valid number.")
 
 
-# ---------------------------------------------------------
 # ENCRYPTION FUNCTION
-# ---------------------------------------------------------
 
 def encrypt_message(message, shift):
     """
@@ -92,9 +67,7 @@ def encrypt_message(message, shift):
     return encrypted_message
 
 
-# ---------------------------------------------------------
 # DECRYPTION FUNCTION
-# ---------------------------------------------------------
 
 def decrypt_message(message, shift):
     """
@@ -128,9 +101,7 @@ def decrypt_message(message, shift):
     return decrypted_message
 
 
-# ---------------------------------------------------------
 # BRUTE FORCE ATTACK
-# ---------------------------------------------------------
 
 def brute_force_attack(ciphertext):
     """
@@ -156,9 +127,7 @@ def brute_force_attack(ciphertext):
         print(f"Shift {shift:2}: {possible_message}")
 
 
-# ---------------------------------------------------------
 # SECURITY INFORMATION
-# ---------------------------------------------------------
 
 def security_information():
 
@@ -185,9 +154,7 @@ Educational Purpose:
 """)
 
 
-# ---------------------------------------------------------
 # ENCRYPT MESSAGE
-# ---------------------------------------------------------
 
 def encryption_process():
 
@@ -211,9 +178,7 @@ def encryption_process():
     print("Encrypted Message:", encrypted)
 
 
-# ---------------------------------------------------------
 # DECRYPT MESSAGE
-# ---------------------------------------------------------
 
 def decryption_process():
 
@@ -237,9 +202,7 @@ def decryption_process():
     print("Decrypted Message :", decrypted)
 
 
-# ---------------------------------------------------------
 # BRUTE FORCE PROCESS
-# ---------------------------------------------------------
 
 def brute_force_process():
 
@@ -255,10 +218,7 @@ def brute_force_process():
 
     brute_force_attack(ciphertext)
 
-
-# ---------------------------------------------------------
 # MAIN MENU
-# ---------------------------------------------------------
 
 def main():
 
@@ -299,9 +259,7 @@ def main():
             print("Please select an option from 1 to 5.")
 
 
-# ---------------------------------------------------------
 # PROGRAM START
-# ---------------------------------------------------------
 
 if __name__ == "__main__":
     main()
